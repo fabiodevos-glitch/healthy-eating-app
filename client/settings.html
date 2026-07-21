@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthy Eating — Settings</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Settings</h1>
+    <p class="subtitle">Your daily targets, from Cal AI (or wherever you track)</p>
+  </header>
+
+  <main>
+    <nav class="tabs">
+      <a href="/index.html">Search &amp; Compare</a>
+      <a href="/plan.html">Weekly Plan</a>
+      <a href="/settings.html" class="active">Settings</a>
+    </nav>
+
+    <form id="settings-form">
+      <label>Calories (kcal)
+        <input type="number" step="any" name="calories" />
+      </label>
+      <label>Protein (g)
+        <input type="number" step="any" name="protein" />
+      </label>
+      <label>Carbs (g)
+        <input type="number" step="any" name="carbs" />
+      </label>
+      <label>Fat (g)
+        <input type="number" step="any" name="fat" />
+      </label>
+      <label>Fiber — minimum (g)
+        <input type="number" step="any" name="fiber" />
+      </label>
+      <label>Sugar — maximum (g)
+        <input type="number" step="any" name="sugar" />
+      </label>
+      <label>Sodium — maximum (mg)
+        <input type="number" step="any" name="sodium" />
+      </label>
+
+      <button type="submit">Save targets</button>
+    </form>
+
+    <p id="status"></p>
+  </main>
+
+  <script src="/settings.js"></script>
+</body>
+</html>

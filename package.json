@@ -1,0 +1,14 @@
+{
+  "name": "healthy-eating-app",
+  "version": "1.0.0",
+  "description": "Personal healthy eating app: search & rank Albert Heijn products by nutrition, and generate weekly meal plans that hit your daily targets.",
+  "private": true,
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "rebuild-catalog": "node server/buildFoodCatalog.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

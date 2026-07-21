@@ -1,0 +1,1057 @@
+{
+  "generatedAt": "2026-07-21T15:54:05.441Z",
+  "meals": [
+    {
+      "id": "banana-pre-workout-",
+      "name": "Banana (pre-workout)",
+      "mealTypes": [
+        "snack"
+      ],
+      "parts": [
+        {
+          "ingredient": "banana",
+          "title": "AH Bananen tros",
+          "grams": 120,
+          "nutrition": {
+            "kcal": 109.2,
+            "protein": 1.3,
+            "carbs": 24,
+            "sugar": 19.2,
+            "fat": 0.4,
+            "saturatedFat": 0.1,
+            "fiber": 2.3,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 109.2,
+        "protein": 1.3,
+        "carbs": 24,
+        "sugar": 19.2,
+        "fat": 0.4,
+        "saturatedFat": 0.1,
+        "fiber": 2.3,
+        "salt": 0
+      }
+    },
+    {
+      "id": "greek-yogurt-with-honey-snack-",
+      "name": "Greek yogurt with honey (snack)",
+      "mealTypes": [
+        "snack"
+      ],
+      "parts": [
+        {
+          "ingredient": "greekYogurt",
+          "title": "Campina Yoghurt Griekse stijl 2%",
+          "grams": 150,
+          "nutrition": {
+            "kcal": 94.5,
+            "protein": 9.6,
+            "carbs": 6.1,
+            "sugar": 6.1,
+            "fat": 3,
+            "saturatedFat": 2.1,
+            "fiber": 0,
+            "salt": 0.4
+          }
+        },
+        {
+          "ingredient": "honey",
+          "title": "AH Honing",
+          "grams": 10,
+          "nutrition": {
+            "kcal": 32.6,
+            "protein": 0,
+            "carbs": 8.1,
+            "sugar": 8.1,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 127.1,
+        "protein": 9.6,
+        "carbs": 14.2,
+        "sugar": 14.2,
+        "fat": 3,
+        "saturatedFat": 2.1,
+        "fiber": 0,
+        "salt": 0.4
+      }
+    },
+    {
+      "id": "bread-with-jam-snack-",
+      "name": "Bread with jam (snack)",
+      "mealTypes": [
+        "snack"
+      ],
+      "parts": [
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 40,
+          "nutrition": {
+            "kcal": 94.4,
+            "protein": 3.9,
+            "carbs": 17.2,
+            "sugar": 0.4,
+            "fat": 0.6,
+            "saturatedFat": 0.2,
+            "fiber": 2.6,
+            "salt": 0.4
+          }
+        },
+        {
+          "ingredient": "jam",
+          "title": "Hero Jam minder zoet aardbeien",
+          "grams": 20,
+          "nutrition": {
+            "kcal": 24.4,
+            "protein": 0.1,
+            "carbs": 5.6,
+            "sugar": 5.6,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 0.3,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 118.8,
+        "protein": 4,
+        "carbs": 22.8,
+        "sugar": 6,
+        "fat": 0.7,
+        "saturatedFat": 0.2,
+        "fiber": 2.9,
+        "salt": 0.4
+      }
+    },
+    {
+      "id": "protein-pudding-snack-",
+      "name": "Protein pudding (snack)",
+      "mealTypes": [
+        "snack"
+      ],
+      "parts": [
+        {
+          "ingredient": "proteinPudding",
+          "title": "AH Protein pudding vanille smaak",
+          "grams": 200,
+          "nutrition": {
+            "kcal": 152,
+            "protein": 20,
+            "carbs": 11,
+            "sugar": 8,
+            "fat": 3,
+            "saturatedFat": 2,
+            "fiber": 0,
+            "salt": 0.3
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 152,
+        "protein": 20,
+        "carbs": 11,
+        "sugar": 8,
+        "fat": 3,
+        "saturatedFat": 2,
+        "fiber": 0,
+        "salt": 0.3
+      }
+    },
+    {
+      "id": "kwark-with-honey-and-banana",
+      "name": "Kwark with honey and banana",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "snack"
+      ],
+      "parts": [
+        {
+          "ingredient": "kwark",
+          "title": "Campina Magere milde kwark naturel voordeelpak",
+          "grams": 250,
+          "nutrition": {
+            "kcal": 142.5,
+            "protein": 25.8,
+            "carbs": 7,
+            "sugar": 7,
+            "fat": 0.3,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "salt": 0.3
+          }
+        },
+        {
+          "ingredient": "honey",
+          "title": "AH Honing",
+          "grams": 15,
+          "nutrition": {
+            "kcal": 48.9,
+            "protein": 0.1,
+            "carbs": 12.2,
+            "sugar": 12.2,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "banana",
+          "title": "AH Bananen tros",
+          "grams": 100,
+          "nutrition": {
+            "kcal": 91,
+            "protein": 1.1,
+            "carbs": 20,
+            "sugar": 16,
+            "fat": 0.3,
+            "saturatedFat": 0.1,
+            "fiber": 1.9,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 282.4,
+        "protein": 27,
+        "carbs": 39.2,
+        "sugar": 35.2,
+        "fat": 0.6,
+        "saturatedFat": 0.1,
+        "fiber": 1.9,
+        "salt": 0.3
+      }
+    },
+    {
+      "id": "tuna-on-bread",
+      "name": "Tuna on bread",
+      "mealTypes": [
+        "lunch"
+      ],
+      "parts": [
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 100,
+          "nutrition": {
+            "kcal": 236,
+            "protein": 9.7,
+            "carbs": 43,
+            "sugar": 1,
+            "fat": 1.4,
+            "saturatedFat": 0.5,
+            "fiber": 6.4,
+            "salt": 0.9
+          }
+        },
+        {
+          "ingredient": "tuna",
+          "title": "Princes Tonijnstukken in water voordeelpak",
+          "grams": 110,
+          "nutrition": {
+            "kcal": 108.9,
+            "protein": 25.9,
+            "carbs": 0.1,
+            "sugar": 0,
+            "fat": 0.6,
+            "saturatedFat": 0.1,
+            "fiber": 0,
+            "salt": 1
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 344.9,
+        "protein": 35.6,
+        "carbs": 43.1,
+        "sugar": 1,
+        "fat": 2,
+        "saturatedFat": 0.6,
+        "fiber": 6.4,
+        "salt": 1.9
+      }
+    },
+    {
+      "id": "eggs-and-bread-with-ham",
+      "name": "Eggs and bread with ham",
+      "mealTypes": [
+        "breakfast"
+      ],
+      "parts": [
+        {
+          "ingredient": "eggs",
+          "title": "AH Verse scharreleieren L XL",
+          "grams": 150,
+          "nutrition": {
+            "kcal": 196.5,
+            "protein": 18,
+            "carbs": 0.3,
+            "sugar": 0.3,
+            "fat": 13.7,
+            "saturatedFat": 4.5,
+            "fiber": 0,
+            "salt": 0.6
+          }
+        },
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 90,
+          "nutrition": {
+            "kcal": 212.4,
+            "protein": 8.7,
+            "carbs": 38.7,
+            "sugar": 0.9,
+            "fat": 1.3,
+            "saturatedFat": 0.5,
+            "fiber": 5.8,
+            "salt": 0.8
+          }
+        },
+        {
+          "ingredient": "deliMeatHam",
+          "title": "AH Achterham",
+          "grams": 40,
+          "nutrition": {
+            "kcal": 40.8,
+            "protein": 6.4,
+            "carbs": 1.9,
+            "sugar": 0.2,
+            "fat": 0.8,
+            "saturatedFat": 0.3,
+            "fiber": 0,
+            "salt": 0.9
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 449.7,
+        "protein": 33.1,
+        "carbs": 40.9,
+        "sugar": 1.4,
+        "fat": 15.8,
+        "saturatedFat": 5.3,
+        "fiber": 5.8,
+        "salt": 2.3
+      }
+    },
+    {
+      "id": "bread-with-jam-honey-and-banana",
+      "name": "Bread with jam, honey and banana",
+      "mealTypes": [
+        "breakfast"
+      ],
+      "parts": [
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 110,
+          "nutrition": {
+            "kcal": 259.6,
+            "protein": 10.7,
+            "carbs": 47.3,
+            "sugar": 1.1,
+            "fat": 1.5,
+            "saturatedFat": 0.6,
+            "fiber": 7,
+            "salt": 1
+          }
+        },
+        {
+          "ingredient": "jam",
+          "title": "Hero Jam minder zoet aardbeien",
+          "grams": 40,
+          "nutrition": {
+            "kcal": 48.8,
+            "protein": 0.2,
+            "carbs": 11.2,
+            "sugar": 11.2,
+            "fat": 0.2,
+            "saturatedFat": 0,
+            "fiber": 0.5,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "honey",
+          "title": "AH Honing",
+          "grams": 25,
+          "nutrition": {
+            "kcal": 81.5,
+            "protein": 0.1,
+            "carbs": 20.3,
+            "sugar": 20.3,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "banana",
+          "title": "AH Bananen tros",
+          "grams": 130,
+          "nutrition": {
+            "kcal": 118.3,
+            "protein": 1.4,
+            "carbs": 26,
+            "sugar": 20.8,
+            "fat": 0.4,
+            "saturatedFat": 0.1,
+            "fiber": 2.5,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 508.2,
+        "protein": 12.4,
+        "carbs": 104.8,
+        "sugar": 53.4,
+        "fat": 2.1,
+        "saturatedFat": 0.7,
+        "fiber": 10,
+        "salt": 1
+      }
+    },
+    {
+      "id": "bread-with-deli-ham-and-banana",
+      "name": "Bread with deli ham and banana",
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "parts": [
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 110,
+          "nutrition": {
+            "kcal": 259.6,
+            "protein": 10.7,
+            "carbs": 47.3,
+            "sugar": 1.1,
+            "fat": 1.5,
+            "saturatedFat": 0.6,
+            "fiber": 7,
+            "salt": 1
+          }
+        },
+        {
+          "ingredient": "deliMeatHam",
+          "title": "AH Achterham",
+          "grams": 90,
+          "nutrition": {
+            "kcal": 91.8,
+            "protein": 14.4,
+            "carbs": 4.3,
+            "sugar": 0.5,
+            "fat": 1.9,
+            "saturatedFat": 0.7,
+            "fiber": 0.1,
+            "salt": 2
+          }
+        },
+        {
+          "ingredient": "banana",
+          "title": "AH Bananen tros",
+          "grams": 100,
+          "nutrition": {
+            "kcal": 91,
+            "protein": 1.1,
+            "carbs": 20,
+            "sugar": 16,
+            "fat": 0.3,
+            "saturatedFat": 0.1,
+            "fiber": 1.9,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 442.4,
+        "protein": 26.2,
+        "carbs": 71.6,
+        "sugar": 17.6,
+        "fat": 3.7,
+        "saturatedFat": 1.4,
+        "fiber": 9,
+        "salt": 3
+      }
+    },
+    {
+      "id": "smoked-salmon-on-bread",
+      "name": "Smoked salmon on bread",
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "parts": [
+        {
+          "ingredient": "brownBread",
+          "title": "AH Extra lang lekker Zaans bruin heel",
+          "grams": 110,
+          "nutrition": {
+            "kcal": 259.6,
+            "protein": 10.7,
+            "carbs": 47.3,
+            "sugar": 1.1,
+            "fat": 1.5,
+            "saturatedFat": 0.6,
+            "fiber": 7,
+            "salt": 1
+          }
+        },
+        {
+          "ingredient": "smokedSalmon",
+          "title": "Olav's Gerookte zalmfilet",
+          "grams": 100,
+          "nutrition": {
+            "kcal": 183,
+            "protein": 21,
+            "carbs": 0,
+            "sugar": 0,
+            "fat": 11,
+            "saturatedFat": 1.5,
+            "fiber": 0,
+            "salt": 3
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 442.6,
+        "protein": 31.7,
+        "carbs": 47.3,
+        "sugar": 1.1,
+        "fat": 12.5,
+        "saturatedFat": 2.1,
+        "fiber": 7,
+        "salt": 4
+      }
+    },
+    {
+      "id": "greek-yogurt-with-banana-and-honey",
+      "name": "Greek yogurt with banana and honey",
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "parts": [
+        {
+          "ingredient": "greekYogurt",
+          "title": "Campina Yoghurt Griekse stijl 2%",
+          "grams": 300,
+          "nutrition": {
+            "kcal": 189,
+            "protein": 19.2,
+            "carbs": 12.3,
+            "sugar": 12.3,
+            "fat": 6,
+            "saturatedFat": 4.2,
+            "fiber": 0,
+            "salt": 0.8
+          }
+        },
+        {
+          "ingredient": "banana",
+          "title": "AH Bananen tros",
+          "grams": 120,
+          "nutrition": {
+            "kcal": 109.2,
+            "protein": 1.3,
+            "carbs": 24,
+            "sugar": 19.2,
+            "fat": 0.4,
+            "saturatedFat": 0.1,
+            "fiber": 2.3,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "honey",
+          "title": "AH Honing",
+          "grams": 20,
+          "nutrition": {
+            "kcal": 65.2,
+            "protein": 0.1,
+            "carbs": 16.2,
+            "sugar": 16.2,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 363.4,
+        "protein": 20.6,
+        "carbs": 52.5,
+        "sugar": 47.7,
+        "fat": 6.4,
+        "saturatedFat": 4.3,
+        "fiber": 2.3,
+        "salt": 0.8
+      }
+    },
+    {
+      "id": "microwave-rice-meal-large-",
+      "name": "Microwave rice meal (large)",
+      "mealTypes": [
+        "lunch"
+      ],
+      "parts": [
+        {
+          "ingredient": "microwaveRice",
+          "title": "AH Kant-en-klaar zilvervliesrijst",
+          "grams": 400,
+          "nutrition": {
+            "kcal": 644,
+            "protein": 12,
+            "carbs": 116,
+            "sugar": 0,
+            "fat": 13.2,
+            "saturatedFat": 2,
+            "fiber": 5.6,
+            "salt": 3.2
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 644,
+        "protein": 12,
+        "carbs": 116,
+        "sugar": 0,
+        "fat": 13.2,
+        "saturatedFat": 2,
+        "fiber": 5.6,
+        "salt": 3.2
+      }
+    },
+    {
+      "id": "salmon-rice-and-broccoli",
+      "name": "Salmon, rice and broccoli",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "salmonFillet",
+          "title": "AH Zalmfilet",
+          "grams": 200,
+          "nutrition": {
+            "kcal": 358,
+            "protein": 40,
+            "carbs": 0,
+            "sugar": 0,
+            "fat": 22,
+            "saturatedFat": 4,
+            "fiber": 0,
+            "salt": 0.2
+          }
+        },
+        {
+          "ingredient": "rice",
+          "title": "AH Kant-en-klaar zilvervliesrijst",
+          "grams": 220,
+          "nutrition": {
+            "kcal": 354.2,
+            "protein": 6.6,
+            "carbs": 63.8,
+            "sugar": 0,
+            "fat": 7.3,
+            "saturatedFat": 1.1,
+            "fiber": 3.1,
+            "salt": 1.8
+          }
+        },
+        {
+          "ingredient": "broccoli",
+          "title": "AH Biologisch Broccoli",
+          "grams": 150,
+          "nutrition": {
+            "kcal": 40.5,
+            "protein": 4.4,
+            "carbs": 1,
+            "sugar": 0.8,
+            "fat": 1,
+            "saturatedFat": 0.2,
+            "fiber": 4.7,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 752.7,
+        "protein": 51,
+        "carbs": 64.8,
+        "sugar": 0.8,
+        "fat": 30.3,
+        "saturatedFat": 5.3,
+        "fiber": 7.8,
+        "salt": 2
+      }
+    },
+    {
+      "id": "curry-chicken-rice-with-vegetables",
+      "name": "Curry chicken rice with vegetables",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "chickenBreast",
+          "title": "AH Scharrel kipfilet naturel",
+          "grams": 230,
+          "nutrition": {
+            "kcal": 294.4,
+            "protein": 43.7,
+            "carbs": 6.2,
+            "sugar": 2.8,
+            "fat": 10.4,
+            "saturatedFat": 3.2,
+            "fiber": 0.7,
+            "salt": 4.1
+          }
+        },
+        {
+          "ingredient": "currySauce",
+          "title": "Maggi Curry kokossaus",
+          "grams": 130,
+          "nutrition": {
+            "kcal": 211.9,
+            "protein": 1,
+            "carbs": 7.3,
+            "sugar": 2.5,
+            "fat": 19.6,
+            "saturatedFat": 2.2,
+            "fiber": 0.7,
+            "salt": 1.3
+          }
+        },
+        {
+          "ingredient": "rice",
+          "title": "AH Kant-en-klaar zilvervliesrijst",
+          "grams": 220,
+          "nutrition": {
+            "kcal": 354.2,
+            "protein": 6.6,
+            "carbs": 63.8,
+            "sugar": 0,
+            "fat": 7.3,
+            "saturatedFat": 1.1,
+            "fiber": 3.1,
+            "salt": 1.8
+          }
+        },
+        {
+          "ingredient": "mixedVegetables",
+          "title": "AH Roerbakgroente Italiaans",
+          "grams": 100,
+          "nutrition": {
+            "kcal": 28,
+            "protein": 1.2,
+            "carbs": 4.3,
+            "sugar": 3.6,
+            "fat": 0.2,
+            "saturatedFat": 0.1,
+            "fiber": 2.3,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 888.5,
+        "protein": 52.5,
+        "carbs": 81.6,
+        "sugar": 8.9,
+        "fat": 37.5,
+        "saturatedFat": 6.6,
+        "fiber": 6.8,
+        "salt": 7.2
+      }
+    },
+    {
+      "id": "pasta-with-minced-meat-and-tomato-sauce",
+      "name": "Pasta with minced meat and tomato sauce",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "pasta",
+          "title": "Grand' Italia Mini penne tradizionali",
+          "grams": 140,
+          "nutrition": {
+            "kcal": 499.8,
+            "protein": 18.2,
+            "carbs": 100.8,
+            "sugar": 4.5,
+            "fat": 1.8,
+            "saturatedFat": 0.4,
+            "fiber": 3.5,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "minceMeat",
+          "title": "AH Half-om-half gehakt",
+          "grams": 165,
+          "nutrition": {
+            "kcal": 372.9,
+            "protein": 33,
+            "carbs": 0.8,
+            "sugar": 0,
+            "fat": 26.4,
+            "saturatedFat": 11.1,
+            "fiber": 0,
+            "salt": 0.3
+          }
+        },
+        {
+          "ingredient": "tomatoSauce",
+          "title": "AH Pastasaus tomaat mascarpone",
+          "grams": 180,
+          "nutrition": {
+            "kcal": 185.4,
+            "protein": 4.1,
+            "carbs": 13.1,
+            "sugar": 8.6,
+            "fat": 12.4,
+            "saturatedFat": 8.3,
+            "fiber": 2.2,
+            "salt": 1.1
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 1058.1,
+        "protein": 55.3,
+        "carbs": 114.7,
+        "sugar": 13.1,
+        "fat": 40.6,
+        "saturatedFat": 19.8,
+        "fiber": 5.7,
+        "salt": 1.4
+      }
+    },
+    {
+      "id": "burrito-bowl-chicken-rice-pepper-salad-corn-",
+      "name": "Burrito bowl (chicken, rice, pepper, salad, corn)",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "tortillaWrap",
+          "title": "AH Tortilla naturel wraps large 6 stuks",
+          "grams": 70,
+          "nutrition": {
+            "kcal": 217.7,
+            "protein": 6.9,
+            "carbs": 36.4,
+            "sugar": 1.3,
+            "fat": 4.6,
+            "saturatedFat": 0.9,
+            "fiber": 1.6,
+            "salt": 0.7
+          }
+        },
+        {
+          "ingredient": "chickenBreast",
+          "title": "AH Scharrel kipfilet naturel",
+          "grams": 190,
+          "nutrition": {
+            "kcal": 243.2,
+            "protein": 36.1,
+            "carbs": 5.1,
+            "sugar": 2.3,
+            "fat": 8.5,
+            "saturatedFat": 2.7,
+            "fiber": 0.6,
+            "salt": 3.4
+          }
+        },
+        {
+          "ingredient": "rice",
+          "title": "AH Kant-en-klaar zilvervliesrijst",
+          "grams": 150,
+          "nutrition": {
+            "kcal": 241.5,
+            "protein": 4.5,
+            "carbs": 43.5,
+            "sugar": 0,
+            "fat": 4.9,
+            "saturatedFat": 0.8,
+            "fiber": 2.1,
+            "salt": 1.2
+          }
+        },
+        {
+          "ingredient": "bellPepper",
+          "title": "AH Biologisch Paprika rood",
+          "grams": 80,
+          "nutrition": {
+            "kcal": 20,
+            "protein": 0.6,
+            "carbs": 3.4,
+            "sugar": 3.4,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 1.4,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "lettuce",
+          "title": "AH Kropsla",
+          "grams": 40,
+          "nutrition": {
+            "kcal": 5.2,
+            "protein": 0.6,
+            "carbs": 0.1,
+            "sugar": 0.1,
+            "fat": 0.2,
+            "saturatedFat": 0,
+            "fiber": 0.5,
+            "salt": 0
+          }
+        },
+        {
+          "ingredient": "sweetcorn",
+          "title": "AH Biologisch Gekookte maïskolven",
+          "grams": 90,
+          "nutrition": {
+            "kcal": 68.4,
+            "protein": 2.3,
+            "carbs": 10.8,
+            "sugar": 7.3,
+            "fat": 1.3,
+            "saturatedFat": 0.2,
+            "fiber": 2.3,
+            "salt": 0
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 796,
+        "protein": 51,
+        "carbs": 99.3,
+        "sugar": 14.4,
+        "fat": 19.6,
+        "saturatedFat": 4.6,
+        "fiber": 8.5,
+        "salt": 5.3
+      }
+    },
+    {
+      "id": "sausage-with-rice",
+      "name": "Sausage with rice",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "sausage",
+          "title": "Unox Rookworst Gelders varken",
+          "grams": 180,
+          "nutrition": {
+            "kcal": 478.8,
+            "protein": 25.2,
+            "carbs": 0.9,
+            "sugar": 0.9,
+            "fat": 41.4,
+            "saturatedFat": 16.2,
+            "fiber": 0.9,
+            "salt": 3.2
+          }
+        },
+        {
+          "ingredient": "rice",
+          "title": "AH Kant-en-klaar zilvervliesrijst",
+          "grams": 200,
+          "nutrition": {
+            "kcal": 322,
+            "protein": 6,
+            "carbs": 58,
+            "sugar": 0,
+            "fat": 6.6,
+            "saturatedFat": 1,
+            "fiber": 2.8,
+            "salt": 1.6
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 800.8,
+        "protein": 31.2,
+        "carbs": 58.9,
+        "sugar": 0.9,
+        "fat": 48,
+        "saturatedFat": 17.2,
+        "fiber": 3.7,
+        "salt": 4.8
+      }
+    },
+    {
+      "id": "sausage-with-fries",
+      "name": "Sausage with fries",
+      "mealTypes": [
+        "dinner"
+      ],
+      "parts": [
+        {
+          "ingredient": "sausage",
+          "title": "Unox Rookworst Gelders varken",
+          "grams": 180,
+          "nutrition": {
+            "kcal": 478.8,
+            "protein": 25.2,
+            "carbs": 0.9,
+            "sugar": 0.9,
+            "fat": 41.4,
+            "saturatedFat": 16.2,
+            "fiber": 0.9,
+            "salt": 3.2
+          }
+        },
+        {
+          "ingredient": "fries",
+          "title": "Aviko Supercrunch oven pommes frites",
+          "grams": 240,
+          "nutrition": {
+            "kcal": 372,
+            "protein": 6,
+            "carbs": 64.8,
+            "sugar": 2.4,
+            "fat": 8.4,
+            "saturatedFat": 1,
+            "fiber": 6,
+            "salt": 0.4
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 850.8,
+        "protein": 31.2,
+        "carbs": 65.7,
+        "sugar": 3.3,
+        "fat": 49.8,
+        "saturatedFat": 17.2,
+        "fiber": 6.9,
+        "salt": 3.6
+      }
+    }
+  ]
+}

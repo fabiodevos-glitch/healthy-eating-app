@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthy Eating — Search & Compare</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Search &amp; Compare</h1>
+    <p class="subtitle">Nutrition per 100g, Albert Heijn</p>
+  </header>
+
+  <main>
+    <nav class="tabs">
+      <a href="/index.html" class="active">Search &amp; Compare</a>
+      <a href="/plan.html">Weekly Plan</a>
+      <a href="/settings.html">Settings</a>
+    </nav>
+
+    <form id="search-form">
+      <input id="search-input" type="text" placeholder="e.g. bread, yogurt, chicken" autocomplete="off" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status"></p>
+
+    <div id="results"></div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
